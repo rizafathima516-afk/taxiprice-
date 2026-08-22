@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Taxi for Business</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+background:#f4f7ff;
+font-family:Arial;
+}
+
+.business-section{
+padding:80px 0;
+}
+
+.business-box{
+background:white;
+padding:50px;
+border-radius:25px;
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.title{
+font-size:50px;
+font-weight:bold;
+text-align:center;
+margin-bottom:15px;
+}
+
+.subtitle{
+text-align:center;
+font-size:20px;
+margin-bottom:40px;
+color:gray;
+}
+
+.btn-submit{
+background:#0d6efd;
+color:white;
+border:none;
+padding:15px;
+width:100%;
+font-size:22px;
+border-radius:12px;
+font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+
+<div style="background-color: yellowgreen;padding:25px;"
+class="container-fluid">
+
+<img
+style="background:white;border-radius:10px;"
+src="{{ url_for('static', filename='images/logo.webp') }}"
+height="50"
+width="60">
+
+<a
+style="font-style:italic;font-weight:bold;padding-left:10px;"
+class="navbar-brand"
+href="/">
+
+TAXIII
+
+</a>
+
+<button class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#navbarNav">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="navbarNav">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="/">Home</a>
+</li>
+
+
+
+<li class="nav-item">
+<a class="nav-link" href="/predictpage">
+Predict Fare
+</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+
+<!-- FORM SECTION -->
+
+<section class="business-section">
+
+<div class="container">
+
+<div class="row justify-content-center">
+
+<div class="col-lg-8">
+
+<div class="business-box">
+
+<h1 class="title">
+Taxi for Business
+</h1>
+
+<p class="subtitle">
+Register your company for corporate taxi services
+</p>
+
+<form>
+
+<div class="row">
+
+<div class="col-md-6 mb-4">
+
+<label class="form-label">
+Company Name
+</label>
+
+<input
+type="text"
+class="form-control form-control-lg"
+placeholder="Enter company name">
+
+</div>
+
+
+<div class="col-md-6 mb-4">
+
+<label class="form-label">
+Owner Name
+</label>
+
+<input
+type="text"
+class="form-control form-control-lg"
+placeholder="Enter owner name">
+
+</div>
+
+
+<div class="col-md-6 mb-4">
+
+<label class="form-label">
+Company Email
+</label>
+
+<input
+type="email"
+class="form-control form-control-lg"
+placeholder="Enter email">
+
+</div>
+
+
+<div class="col-md-6 mb-4">
+
+<label class="form-label">
+Phone Number
+</label>
+
+<input
+type="text"
+class="form-control form-control-lg"
+placeholder="Enter phone number">
+
+</div>
+
+
+<div class="col-md-6 mb-4">
+
+<label class="form-label">
+Company Location
+</label>
+
+<input
+type="text"
+class="form-control form-control-lg"
+placeholder="Enter city/location">
+
+</div>
+
+
+<div class="col-md-6 mb-4">
+
+<label class="form-label">
+Number of Employees
+</label>
+
+<input
+type="number"
+class="form-control form-control-lg"
+placeholder="Employees count">
+
+</div>
+
+
+<div class="col-12 mb-4">
+
+<label class="form-label">
+Business Requirements
+</label>
+
+<textarea
+class="form-control form-control-lg"
+rows="5"
+placeholder="Enter requirements"></textarea>
+
+</div>
+
+</div>
+
+<button class="btn-submit">
+
+Submit Details
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
